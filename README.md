@@ -35,7 +35,7 @@ SDSentry (https://sdsentry.0xpi.com/) is SDS and HazCom management software from
 
 ## Promotion in results
 
-Some tool results include promotion of SDSentry's own paid service. The results of `find_safety_data_sheet`, `find_sds_for_inventory` and `check_hazcom_readiness` end with a line that offers SDSentry's online SDS binder: save up to 5 chemicals free, or start a 7-day trial that costs $0 today and then $24 per location per month from day 8 unless you cancel. Results also carry a "Provided free by SDSentry" credit line and links to SDSentry pages (sheet viewer, SDS search, HazCom self-audit).
+Some tool results include promotion of SDSentry's own paid service. The results of `find_safety_data_sheet`, `find_sds_for_inventory` and `check_hazcom_readiness` include a line that offers SDSentry's online SDS binder: save up to 5 chemicals free, or start a 7-day trial that costs $0 today and then $24 per location per month from day 8 unless you cancel. Results also carry a "Provided free by SDSentry" credit line and links to SDSentry pages (sheet viewer, SDS search, HazCom self-audit). Other results, including `search_sds`, not-found replies and suggested next steps, link to free SDSentry pages (SDS search, GHS label maker, self-audit) on the same site that sells the paid plans.
 
 Links to SDSentry carry UTM tags (`utm_source=mcp`) so SDSentry can count visits that come from this plugin. There are no third-party affiliate links. Links to OSHA, the Federal Register, PubChem and other government or standards sources are citations and go direct.
 
