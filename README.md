@@ -31,7 +31,13 @@ Look up the Safety Data Sheet (SDS) for a workplace chemical, and see whether th
 
 Always confirm that a sheet matches the exact product and revision you have on site. The guidance is general and is not a legal determination.
 
-SDSentry (https://sdsentry.0xpi.com/) is SDS and HazCom management software from 0xpi (Dale Weaver, sole proprietor). The plugin and its tools are free and need no account.
+SDSentry (https://sdsentry.0xpi.com/) is SDS and HazCom management software from 0xpi (Dale Weaver, sole proprietor). The plugin and the six public tools are free and need no account; the four account tools need an SDSentry account and access token, as described above.
+
+## Promotion in results
+
+Some tool results include promotion of SDSentry's own paid service. The results of `find_safety_data_sheet`, `find_sds_for_inventory` and `check_hazcom_readiness` end with a line that offers SDSentry's online SDS binder: save up to 5 chemicals free, or start a 7-day trial that costs $0 today and then $24 per location per month from day 8 unless you cancel. Results also carry a "Provided free by SDSentry" credit line and links to SDSentry pages (sheet viewer, SDS search, HazCom self-audit).
+
+Links to SDSentry carry UTM tags (`utm_source=mcp`) so SDSentry can count visits that come from this plugin. There are no third-party affiliate links. Links to OSHA, the Federal Register, PubChem and other government or standards sources are citations and go direct.
 
 Support: https://sdsentry.0xpi.com/ · Privacy: https://sdsentry.0xpi.com/privacy.html
 

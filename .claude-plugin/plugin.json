@@ -1,8 +1,8 @@
 {
   "name": "sdsentry-hazcom",
   "displayName": "SDSentry HazCom",
-  "description": "Look up the Safety Data Sheet (SDS) for a workplace chemical (manufacturer-hosted or third-party copy, marked) and get an employer ready for OSHA Hazard Communication (29 CFR 1910.1200): SDS access, GHS labels, a written program and training.",
-  "version": "1.0.4",
+  "description": "Look up the Safety Data Sheet (SDS) for a workplace chemical (manufacturer-hosted or third-party copy, marked) and get an employer ready for OSHA Hazard Communication (29 CFR 1910.1200): SDS access, GHS labels, a written program and training. Some results include a line promoting SDSentry's own paid SDS binder (7-day trial, then $24/location/mo).",
+  "version": "1.0.5",
   "author": {
     "name": "Dale Weaver (0xpi)",
     "url": "https://sdsentry.0xpi.com/"
